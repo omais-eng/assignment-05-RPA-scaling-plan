@@ -1,0 +1,19 @@
+Bot,Department,Scenario,Total,Successful,Failed,Success Rate,Avg Time (s),Utilization,Queue Backlog
+Bot-Finance-01,Finance,Normal Day,100,95,5,95.0%,30.7,85.3%,4
+Bot-Finance-02,Finance,Normal Day,100,98,2,98.0%,80.9,100%,0
+Bot-HR-01,HR,Normal Day,100,96,4,96.0%,63.2,100%,0
+Bot-Procurement-01,Procurement,Normal Day,100,96,4,96.0%,40.2,100%,3
+Bot-Procurement-02,Procurement,Normal Day,100,99,1,99.0%,82.0,100%,0
+Bot-Finance-01,Finance,End-of-Month Spike,300,280,20,93.3%,63.1,100%,12
+Bot-Finance-02,Finance,End-of-Month Spike,300,279,21,93.0%,36.2,100%,13
+Bot-HR-01,HR,End-of-Month Spike,300,272,28,90.7%,38.6,100%,22
+Bot-Procurement-01,Procurement,End-of-Month Spike,300,273,27,91.0%,58.5,100%,27
+Bot-Procurement-02,Procurement,End-of-Month Spike,300,274,26,91.3%,77.1,100%,21
+Bot-Finance-01,Finance,After Scaling,150,142,8,94.7%,64.0,100%,4
+Bot-Finance-02,Finance,After Scaling,150,145,5,96.7%,68.3,100%,4
+Bot-HR-01,HR,After Scaling,150,145,5,96.7%,42.6,100%,0
+Bot-Procurement-01,Procurement,After Scaling,150,146,4,97.3%,44.4,100%,0
+Bot-Procurement-02,Procurement,After Scaling,150,143,7,95.3%,88.5,100%,6
+Bot-Finance-03,Finance,After Scaling,150,144,6,96.0%,58.7,100%,1
+Bot-HR-02,HR,After Scaling,150,144,6,96.0%,82.0,100%,0
+Bot-Procurement-03,Procurement,After Scaling,150,142,8,94.7%,90.0,100%,3
